@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">RadioButtonIntro</string>
+    <string name="m1">Hello, I am a </string>
+    <string name="m2">Human</string>
+    <string name="m3">Robot</string>
+    <string name="gender">My gender is </string>
+    <string name="gender1">Male</string>
+    <string name="gender2">Female</string>
+    <string name="gender3">Prefer not to say</string>
+    <string name="bloodGroup">and my blood group is </string>
+    <string name="bg1">+ve</string>
+    <string name="bg2">-ve</string>
+    <string name="submit">Submit</string>
+    <string name="clr">Clear</string>
+    <string name="fin">Final</string>
+</resources>
